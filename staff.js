@@ -90,7 +90,7 @@ const ERRORS = {
   'shift changed': 'הסידור השתנה בינתיים. סגרו, בדקו מה כתוב עכשיו ונסו שוב.',
   'bad hours': 'שעת הסיום צריכה להיות אחרי שעת ההתחלה.', 'nothing to copy': 'בשבוע הקודם אין סידור להעתיק.',
   'no product': 'צריך לבחור מוצר או לכתוב שם.', 'unknown product': 'המוצר כבר לא ברשימה. רענן את הדף.', 'unknown shortage': 'הדיווח כבר לא קיים. רענן את הדף.',
-  'already ordered': 'כבר הוזמן, אי אפשר לבטל.',
+  'already ordered': 'כבר הוזמן, אי אפשר לבטל.', 'server error': 'משהו השתבש בשרת. נסה שוב.',
 };
 
 async function loadStock(draw = true) {
